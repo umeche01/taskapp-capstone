@@ -1,0 +1,50 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform.lock.hcl
+*.tfvars.backup
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive variable files
+*.tfvars
+!example.tfvars
+
+# Kops secrets
+kops/secrets/
+
+# Kubernetes secrets (never commit plain secrets)
+*-secret.yaml
+*-secrets.yaml
+!sealed-*.yaml
+!*sealed-secret*.yaml
+
+# AWS credentials
+.aws/
+credentials
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Editor
+.vscode/
+.idea/
+
+# Ansible vault
+*.vault
+vault-password
+
+# Temporary files
+tmp/
+temp/
